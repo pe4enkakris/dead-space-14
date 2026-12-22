@@ -342,7 +342,7 @@
       capacity: 1
       rechargeMultiplier: 1.5
   - type: Gun
-    fireRate: 1
+    fireRate: 0.6
     # As fast as the other proto-kinetic guns: its bolts fly as far as theirs and do not skip through fauna or walls.
     projectileSpeed: 25
     selectedMode: SemiAuto
@@ -467,7 +467,7 @@
     maxAngle: -43
   - type: Wieldable
   - type: Gun
-    fireRate: 0.3
+    fireRate: 0.5
     projectileSpeed: 40
     selectedMode: SemiAuto
     angleDecay: 45
@@ -504,9 +504,10 @@
     whitelist:
       tags:
       - PKAUpgrade
-  # Built for the thin lavaland air like any proto-kinetic gun: half damage anywhere else.
+  # Built for the thin lavaland air like any proto-kinetic gun, but hits much harder: 3.5 times weaker anywhere else.
   - type: LavalandPressureDamage
     applyToMelee: false # the bayonet is an ordinary knife
+    outOfRangeModifier: 0.2857
   - type: ContainerContainer
     containers:
       upgrades: !type:Container
